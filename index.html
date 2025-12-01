@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tribal Handicrafts - Innovation Slider</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/CustomEase.min.js"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-container">
+        <section id="hero-section" class="page-section hero-section">
+            <div class="animated-bg"></div>
+            <div class="hero-image-overlay"></div>
+            <div class="float-geometric square" data-lag="0.15" style="width: 80px; height: 80px; top: 10%; left: 15%; background: var(--color-shimmer-gold);"></div>
+            <div class="float-geometric triangle" data-lag="0.25" style="width: 60px; height: 60px; bottom: 20%; right: 10%; background: var(--color-bronze);"></div>
+            <div class="float-geometric" data-lag="0.05" style="width: 100px; height: 100px; top: 50%; left: 5%; transform: translateY(-50%); background: var(--color-dark-teal);"></div>
+            <div class="float-geometric" data-lag="0.2" style="width: 70px; height: 70px; top: 80%; right: 30%; background: var(--color-bg-light);"></div>
+            
+            <div class="content-wrapper" style="text-align: center;">
+                <h1 class="main-title metallic-text" style="font-size: 5rem; line-height: 1.1;">
+                    <span>T</span><span>R</span><span>I</span><span>B</span><span>A</span><span>L</span><br>
+                    <span>H</span><span>A</span><span>N</span><span>D</span><span>I</span><span>C</span><span>R</span><span>A</span><span>F</span><span>T</span><span>S</span>
+                </h1>
+                <p class="handicraft-text" style="font-size: 2.5em; letter-spacing: 0.2em; margin-top: 10px; margin-bottom: 20px;"></p>
+                <p class="hero-subtitle" style="max-width: 600px; margin: 0 auto 40px; font-size: 1.25rem; opacity: 0; transform: translateY(20px);">
+                    We are redefining *heritage commerce. Discover how indigenous craft and ethical enterprise drive **250% economic impact*.
+                </p>
+                <button id="hero-cta" class="cta-button" style="opacity: 0; transform: translateY(20px);">See The Transformation <i class="fas fa-bolt"></i></button>
+            </div>
+            
+            <div class="hero-main-image-container">
+                <img src="https://www.unnatisilks.com/cdn/shop/files/U-3.jpg?v=1704194906&width=2500" alt="Tribal artisan woman weaving textiles">
+            </div>
+        </section>
+
+        <section id="heritage-section" class="page-section heritage-section">
+            <div class="content-wrapper">
+                <h2 class="section-title">The Rich Heritage of Tribal Artisanship</h2>
+                <div class="heritage-grid">
+                    <div class="card">
+                        <div class="card-image-placeholder card-image-1"></div>
+                        <i class="fas fa-map icon-accent"></i>
+                        <h3>Ancient Pottery Traditions</h3>
+                        <p>Celtic and prehistoric pottery techniques passed down through generations, utilizing locally sourced materials and ancient firing methods.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-image-placeholder card-image-2"></div>
+                        <i class="fas fa-hand-holding-box icon-accent"></i>
+                        <h3>Traditional Textile Arts</h3>
+                        <p>Complex weaving, natural dyeing, and embroidery methods that narrate tribal mythology, culture, and social hierarchy.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-image-placeholder card-image-3"></div>
+                        <i class="fas fa-hammer icon-accent"></i>
+                        <h3>Masterful Woodcraft</h3>
+                        <p>Carving, sculptural, and joinery techniques used for ceremonial tools, musical instruments, and intricate domestic items.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-image-placeholder card-image-4"></div>
+                        <i class="fas fa-coins icon-accent"></i>
+                        <h3>Precious Metalwork</h3>
+                        <p>Filigree, casting, and alloying used to create culturally significant jewelry, ornaments, and ceremonial objects.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-image-placeholder card-image-5"></div>
+                        <i class="fas fa-leaf icon-accent"></i>
+                        <h3>Natural Fiber Arts</h3>
+                        <p>Artisan skills in basketry, mat weaving, and sculpting using sustainable natural fibers, reeds, and grasses.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-image-placeholder card-image-6"></div>
+                        <i class="fas fa-mask icon-accent"></i>
+                        <h3>Ceremonial Masks & Painting</h3>
+                        <p>The creation of religious masks, ritualistic sculptures, and traditional wall paintings for cultural festivals and rites.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="challenges-section" class="page-section challenges-section">
+            <div class="content-wrapper" style="text-align: center;">
+                <h2 class="section-title">The Current Crisis: Economic & Cultural Challenges</h2>
+                <div class="challenges-grid" style="display: flex; justify-content: space-around; flex-wrap: wrap; gap: 40px; margin-top: 50px;">
+                    <div class="data-point crisis-meter" id="income-crisis">
+                        <div class="meter-ring" id="income-meter"></div>
+                        <div class="meter-inner-circle">
+                            <i class="fas fa-chart-line icon-accent" style="font-size: 1.5rem; margin-bottom: 5px;"></i>
+                            <div class="stat-number" style="font-size: 3rem; font-weight: 900; color: var(--color-shimmer-gold);">73<span style="font-size: 1.5rem;">%</span></div>
+                            <p style="font-size: 0.9rem; margin-top: 5px;">Below Poverty Line</p>
+                        </div>
+                    </div>
+                    <div class="data-point" data-lag="0.1">
+                        <i class="fas fa-times-circle icon-accent"></i>
+                        <div class="stat-number" style="font-size: 3rem; font-weight: 900; color: var(--color-bronze);"><span data-target="90">0</span><span style="font-size: 1.5rem;">%</span></div>
+                        <p style="font-size: 0.9rem; text-transform: uppercase;">Lost Market Share</p>
+                    </div>
+                    <div class="data-point" data-lag="0.2">
+                        <i class="fas fa-users-slash icon-accent"></i>
+                        <div class="stat-number" style="font-size: 3rem; font-weight: 900; color: var(--color-bronze);"><span data-target="50">0</span><span style="font-size: 1.5rem;">%</span></div>
+                        <p style="font-size: 0.9rem; text-transform: uppercase;">Youth Exit Rate</p>
+                    </div>
+                    <div class="data-point" data-lag="0.15">
+                        <i class="fas fa-calendar-times icon-accent"></i>
+                        <div class="stat-number" style="font-size: 3rem; font-weight: 900; color: var(--color-bronze);"><span data-target="15">0</span></div>
+                        <p style="font-size: 0.9rem; text-transform: uppercase;">Years to Extinction</p>
+                    </div>
+                </div>
+                <div class="challenge-box" style="margin-top: 60px; padding: 25px; border: 1px dashed var(--color-bronze); max-width: 800px; margin-left: auto; margin-right: auto; opacity: 0; transform: translateY(30px);">
+                    <i class="fas fa-radiation icon-accent" style="color: var(--color-bronze); font-size: 2rem;"></i>
+                    <p style="font-size: 1.1rem;">The craft heritage faces <strong style="color: var(--color-shimmer-gold);">extinction</strong> due to a lack of market access, exploitation by middlemen, and a massive exodus of young artisans.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="capacity-section" class="page-section capacity-section">
+            <div class="content-wrapper">
+                <h2 class="section-title">Building Capacity for Sustainable Prosperity</h2>
+                <div class="capacity-grid">
+                    <div class="card">
+                        <i class="fas fa-laptop-code icon-accent"></i>
+                        <h3>Digital Empowerment</h3>
+                        <p>Providing training in e-commerce, digital marketing, and intellectual property protection to access global markets directly.</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-handshake icon-accent"></i>
+                        <h3>Fair Trade Ecosystems</h3>
+                        <p>Establishing cooperative models and ensuring transparent pricing, guaranteeing artisans retain >90% of the sale price.</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-graduation-cap icon-accent"></i>
+                        <h3>Apprenticeship & Innovation</h3>
+                        <p>Creating formal apprenticeship programs to transmit skills and integrating sustainable design thinking for modern relevance.</p>
+                    </div>
+                    <div class="card">
+                        <i class="fas fa-piggy-bank icon-accent"></i>
+                        <h3>Micro-Finance Access</h3>
+                        <p>Offering low-interest micro-loans for purchasing raw materials and necessary equipment, bypassing predatory lenders.</p>
+                    </div>
+                </div>
+                <div class="impact-box" style="margin-top: 60px; text-align: center; background-color: var(--color-dark-teal); padding: 30px; border-radius: 10px; box-shadow: 0 0 30px rgba(0, 51, 51, 0.7);">
+                    <h3 style="font-size: 1.5rem; margin-bottom: 10px; color: var(--color-text);">Our Goal: Economic Impact</h3>
+                    <p style="font-size: 1.2rem; margin-bottom: 20px;">We aim to multiply income through ethical commerce, resulting in a minimum:</p>
+                    <div class="impact-glitch">250% Income Increase</div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <div class="navigation-controls">
+        <button id="nav-back" class="nav-button">Back</button>
+        <button id="nav-next" class="nav-button">Next Page</button>
+        <button id="back-to-top-cta" class="back-to-top-button" style="display: none;">Back to Top <i class="fas fa-angle-up"></i></button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
